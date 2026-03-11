@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200">
+<rect width="400" height="200" fill="#0f766e"/>
+<rect x="60" y="50" width="80" height="80" fill="white"/>
+<rect x="160" y="50" width="80" height="80" fill="white"/>
+<rect x="260" y="50" width="80" height="80" fill="white"/>
+<text x="120" y="180" fill="white" font-size="20">Virtualización</text>
+</svg>

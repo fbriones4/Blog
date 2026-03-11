@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infraestructura y Virtualización en la Empresa</title>
+  <meta name="description" content="Blog académico sobre infraestructura TI y virtualización en entornos empresariales.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">Comunicación e Imagen Profesional</p>
+      <h1>Infraestructura y Virtualización en la Empresa</h1>
+      <p class="subtitle">
+        Blog académico sobre tecnologías modernas de TI, su impacto en la operación empresarial
+        y su importancia en la transformación digital.
+      </p>
+    </div>
+  </header>
+
+  <nav class="indice container" aria-label="Índice del contenido">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#introduccion">Introducción</a></li>
+      <li><a href="#infraestructura">Infraestructura TI empresarial</a></li>
+      <li><a href="#virtualizacion">Virtualización de servidores</a></li>
+      <li><a href="#tipos-virtualizacion">Tipos de virtualización</a></li>
+      <li><a href="#tabla-comparativa">Tabla comparativa</a></li>
+      <li><a href="#conclusion">Conclusión</a></li>
+      <li><a href="#referencias">Referencias</a></li>
+    </ol>
+  </nav>
+
+  <main class="container">
+
+    <section id="introduccion" class="bloque">
+      <h2>Introducción</h2>
+      <p>
+        En la actualidad, las organizaciones dependen de plataformas tecnológicas robustas
+        para almacenar información, ejecutar aplicaciones, facilitar la comunicación interna
+        y asegurar la continuidad del negocio. En ese contexto, la infraestructura TI y la
+        virtualización se han convertido en dos pilares fundamentales de la gestión tecnológica.
+      </p>
+      <p>
+        La infraestructura proporciona la base física y lógica sobre la que operan los sistemas,
+        mientras que la virtualización permite optimizar recursos, mejorar la escalabilidad y
+        aumentar la eficiencia operativa. Ambas áreas resultan clave para empresas que buscan
+        modernizar sus servicios y responder de manera ágil a las exigencias del entorno digital.
+      </p>
+    </section>
+
+    <article id="infraestructura" class="tema">
+      <h2>Infraestructura TI Empresarial</h2>
+
+      <figure>
+        <img src="images/datacenter.png" alt="Centro de datos empresarial con filas de servidores">
+        <figcaption>
+          Figura 1. Centro de datos empresarial utilizado para alojar servidores, redes y servicios críticos.
+        </figcaption>
+      </figure>
+
+      <p>
+        La infraestructura de tecnologías de la información (TI) es el conjunto de componentes
+        físicos y lógicos que permiten a una organización operar sus sistemas digitales
+        <span class="cita">(Menken, 2023)</span>.
+      </p>
+
+      <p>
+        Incluye servidores, redes, almacenamiento, centros de datos, sistemas operativos,
+        herramientas de seguridad y servicios en la nube. Una infraestructura bien diseñada
+        permite garantizar disponibilidad, rendimiento, protección de la información y
+        continuidad operativa ante incidentes técnicos o picos de demanda.
+      </p>
+
+      <p>
+        En el ámbito empresarial, la infraestructura TI no solo sostiene los procesos internos,
+        sino que también facilita la prestación de servicios al cliente, el trabajo colaborativo,
+        el acceso remoto y la administración eficiente de recursos tecnológicos.
+      </p>
+
+      <h3>Componentes principales</h3>
+      <ul>
+        <li>Servidores físicos y virtuales.</li>
+        <li>Redes empresariales y conectividad.</li>
+        <li>Almacenamiento de datos.</li>
+        <li>Sistemas de seguridad informática.</li>
+        <li>Servicios locales, híbridos y en la nube.</li>
+      </ul>
+    </article>
+
+    <article id="virtualizacion" class="tema">
+      <h2>Virtualización de Servidores</h2>
+
+      <figure>
+        <img src="images/virtualizacion.png" alt="Esquema de virtualización con hipervisor y máquinas virtuales">
+        <figcaption>
+          Figura 2. Arquitectura de virtualización basada en un hipervisor y varias máquinas virtuales.
+        </figcaption>
+      </figure>
+
+      <p>
+        La virtualización es una tecnología que permite ejecutar múltiples sistemas operativos
+        o entornos independientes dentro de un mismo servidor físico mediante el uso de un
+        hipervisor <span class="cita">(Portnoy, 2022)</span>.
+      </p>
+
+      <p>
+        Gracias a esta técnica, las empresas pueden aprovechar mejor el hardware disponible,
+        reducir costos de adquisición y mantenimiento, desplegar nuevos servicios con mayor
+        rapidez y facilitar tareas de respaldo, migración y recuperación ante fallos.
+      </p>
+
+      <p>
+        La virtualización también contribuye a una administración más flexible, ya que permite
+        separar cargas de trabajo, crear entornos de prueba y mejorar la continuidad del negocio
+        sin depender exclusivamente de ampliar infraestructura física.
+      </p>
+
+      <h3>Beneficios principales</h3>
+      <ul>
+        <li>Mayor aprovechamiento del hardware.</li>
+        <li>Reducción de costos de infraestructura.</li>
+        <li>Mejor escalabilidad y flexibilidad.</li>
+        <li>Facilidad para pruebas y despliegues.</li>
+        <li>Recuperación más ágil ante incidencias.</li>
+      </ul>
+    </article>
+
+    <section id="tipos-virtualizacion" class="tema carrusel-section">
+      <h2>Tipos de Virtualización</h2>
+      <p class="intro-carrusel">
+        A continuación se presentan cuatro tipos de virtualización ampliamente utilizados
+        en entornos empresariales.
+      </p>
+
+      <div class="carousel" id="carousel-virtualizacion">
+        <button class="carousel-btn prev" data-target="virtualizacion-track" aria-label="Anterior">&#10094;</button>
+
+        <div class="carousel-window">
+          <div class="carousel-track" id="virtualizacion-track">
+            <article class="slide">
+              <h3>Virtualización de servidores</h3>
+              <p>
+                Divide un servidor físico en varias máquinas virtuales independientes,
+                lo que permite consolidar servicios y optimizar recursos.
+              </p>
+            </article>
+
+            <article class="slide">
+              <h3>Virtualización de escritorios</h3>
+              <p>
+                Permite acceder a escritorios virtuales desde distintos dispositivos,
+                facilitando la movilidad, el teletrabajo y la administración centralizada.
+              </p>
+            </article>
+
+            <article class="slide">
+              <h3>Virtualización de redes</h3>
+              <p>
+                Crea redes lógicas sobre infraestructura física, mejorando la segmentación,
+                la seguridad y la flexibilidad operativa.
+              </p>
+            </article>
+
+            <article class="slide">
+              <h3>Virtualización de almacenamiento</h3>
+              <p>
+                Agrupa varios recursos de almacenamiento en un sistema lógico único para
+                facilitar la administración y el uso eficiente del espacio.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <button class="carousel-btn next" data-target="virtualizacion-track" aria-label="Siguiente">&#10095;</button>
+      </div>
+
+      <div class="dots" id="dots-virtualizacion"></div>
+    </section>
+
+    <section id="tabla-comparativa" class="bloque">
+      <h2>Tabla comparativa: Infraestructura y Virtualización</h2>
+
+      <div class="tabla-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Aspecto</th>
+              <th>Infraestructura TI</th>
+              <th>Virtualización</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Definición</td>
+              <td>Base física y lógica que soporta los servicios tecnológicos.</td>
+              <td>Tecnología que abstrae recursos físicos para crear entornos virtuales.</td>
+            </tr>
+            <tr>
+              <td>Objetivo principal</td>
+              <td>Garantizar operación, conectividad, almacenamiento y seguridad.</td>
+              <td>Optimizar recursos y mejorar la flexibilidad operativa.</td>
+            </tr>
+            <tr>
+              <td>Componentes</td>
+              <td>Servidores, redes, almacenamiento, nube y seguridad.</td>
+              <td>Hipervisor, máquinas virtuales, recursos compartidos.</td>
+            </tr>
+            <tr>
+              <td>Beneficio empresarial</td>
+              <td>Soporte estable para procesos críticos.</td>
+              <td>Reducción de costos y despliegue más rápido.</td>
+            </tr>
+            <tr>
+              <td>Relación entre ambas</td>
+              <td>Proporciona la plataforma base.</td>
+              <td>Se apoya en la infraestructura para funcionar eficientemente.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="conclusion" class="conclusion">
+      <h2>Conclusión</h2>
+      <p>
+        La infraestructura TI y la virtualización son dos elementos complementarios dentro
+        de la gestión tecnológica empresarial. Mientras la infraestructura proporciona la
+        base operativa para que funcionen los sistemas, la virtualización permite usar esos
+        recursos de forma más eficiente, flexible y escalable.
+      </p>
+      <p>
+        En conjunto, ambas tecnologías favorecen la modernización de las organizaciones,
+        mejoran la continuidad del negocio y permiten responder con mayor rapidez a los
+        cambios del entorno digital. Por ello, su correcta implementación representa una
+        ventaja competitiva en el contexto empresarial actual.
+      </p>
+    </section>
+
+  </main>
+
+  <footer id="referencias" class="site-footer">
+    <div class="container">
+      <h1 >Referencias</h1>
+      <ul class="referencias">
+        <li>Menken, I. (2023). <em>Network infrastructure and cloud computing</em>. Emereo Publishing.</li>
+        <li>Portnoy, M. (2022). <em>Virtualization essentials</em>. Wiley.</li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
